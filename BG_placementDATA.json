@@ -1,0 +1,45 @@
+{
+    "coordinate_system": "Maya_Y_Up",
+    "unit": "cm",
+    "rotation_unit": "degrees",
+    "objects": [
+        {
+            "asset": "tree",
+            "position": [
+                4471.9621,
+                0.0,
+                3404.8782
+            ],
+            "rotation": [
+                0.0,
+                -43.2975,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "tree",
+            "position": [
+                6182.7033,
+                0.0,
+                3404.8782
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        }
+    ]
+}
