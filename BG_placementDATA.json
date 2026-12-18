@@ -4,15 +4,186 @@
     "rotation_unit": "degrees",
     "objects": [
         {
-            "asset": "tree",
+            "asset": "BG_fence",
             "position": [
-                4471.9621,
-                0.0,
-                3404.8782
+                -5028.8566,
+                6587.3493,
+                96.7899
             ],
             "rotation": [
-                0.0,
-                -43.2975,
+                -90.0,
+                -9.9655,
+                -0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12583.2676,
+                1075.4912,
+                -4363.4014
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                8270.0847,
+                5081.7651,
+                5631.1232
+            ],
+            "rotation": [
+                -90.0,
+                1.7181,
+                -0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                7684.2683,
+                5081.7651,
+                5648.6947
+            ],
+            "rotation": [
+                -90.0,
+                1.7181,
+                -0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                7098.452,
+                5081.7651,
+                5666.2661
+            ],
+            "rotation": [
+                -90.0,
+                1.7181,
+                -0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                6512.6357,
+                5081.7651,
+                5683.8375
+            ],
+            "rotation": [
+                -90.0,
+                1.7181,
+                -0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                5926.8194,
+                5081.7651,
+                5701.4089
+            ],
+            "rotation": [
+                -90.0,
+                1.7181,
+                -0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                5025.0464,
+                5018.8945,
+                5708.0837
+            ],
+            "rotation": [
+                -90.0,
+                1.7181,
+                -0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                4439.2301,
+                5018.8945,
+                5725.6551
+            ],
+            "rotation": [
+                -90.0,
+                1.7181,
+                -0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                3853.4138,
+                5018.8945,
+                5743.2265
+            ],
+            "rotation": [
+                -90.0,
+                46.6018,
                 0.0
             ],
             "rotation_order": "xyz",
@@ -23,11 +194,2044 @@
             ]
         },
         {
-            "asset": "tree",
+            "asset": "BG_fence",
             "position": [
-                6182.7033,
+                3450.7388,
+                5018.8945,
+                6169.0696
+            ],
+            "rotation": [
+                -90.0,
+                46.6018,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                -4854.1945,
+                6587.3493,
+                653.0439
+            ],
+            "rotation": [
+                -90.0,
+                -68.5957,
+                -0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                -4640.3071,
+                6587.3493,
+                1198.701
+            ],
+            "rotation": [
+                -90.0,
+                -68.5957,
+                -0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                -4426.4197,
+                6587.3493,
+                1744.3581
+            ],
+            "rotation": [
+                -90.0,
+                -68.5957,
+                -0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                -4212.5323,
+                6587.3493,
+                2290.0152
+            ],
+            "rotation": [
+                -90.0,
+                -68.5957,
+                -0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                -3998.6449,
+                6587.3493,
+                2835.6723
+            ],
+            "rotation": [
+                -90.0,
+                -68.5957,
+                -0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                -4579.0952,
+                6587.3493,
+                3808.66
+            ],
+            "rotation": [
+                90.0,
+                -59.0222,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                -4880.754,
+                6587.3493,
+                4311.1454
+            ],
+            "rotation": [
+                90.0,
+                -59.0222,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                -5182.4127,
+                6587.3493,
+                4813.6307
+            ],
+            "rotation": [
+                90.0,
+                -59.0222,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                -5484.0715,
+                6587.3493,
+                5316.116
+            ],
+            "rotation": [
+                90.0,
+                -59.0222,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                -4277.4364,
+                6587.3493,
+                3306.1747
+            ],
+            "rotation": [
+                90.0,
+                -59.0222,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                -5782.2598,
+                6587.3493,
+                5812.5177
+            ],
+            "rotation": [
+                90.0,
+                -59.0222,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                -6083.9185,
+                6587.3493,
+                6315.0031
+            ],
+            "rotation": [
+                90.0,
+                -59.0222,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                -6051.3006,
+                6587.3493,
+                -80.8367
+            ],
+            "rotation": [
+                -90.0,
+                -9.9655,
+                -0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                -5606.0936,
+                6587.3493,
+                -4.6346
+            ],
+            "rotation": [
+                -90.0,
+                -9.9655,
+                -0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                10950.6992,
+                434.9953,
+                -5252.2524
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                10979.083,
+                434.9953,
+                -4666.8604
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11007.4678,
+                434.9953,
+                -4081.4685
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                10950.6992,
+                755.2432,
+                -5252.2524
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                10979.083,
+                755.2432,
+                -4666.8604
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                10950.6992,
+                1075.4912,
+                -5252.2524
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                10979.083,
+                1075.4912,
+                -4666.8604
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                10950.6992,
+                1395.7391,
+                -5252.2524
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                10979.083,
+                1395.7391,
+                -4666.8604
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11007.4678,
+                1395.7391,
+                -4081.4685
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11035.8516,
+                434.9953,
+                -3496.0759
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11035.8516,
+                755.2432,
+                -3496.0759
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11035.8516,
+                1075.4912,
+                -3496.0759
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11035.8516,
+                1395.7391,
+                -3496.0759
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11285.7617,
+                434.9953,
+                -5268.4995
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11314.1465,
+                434.9953,
+                -4683.1074
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11285.7617,
+                755.2432,
+                -5268.4995
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11314.1465,
+                755.2432,
+                -4683.1074
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11285.7617,
+                1075.4912,
+                -5268.4995
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11314.1465,
+                1075.4912,
+                -4683.1074
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11342.5312,
+                1075.4912,
+                -4097.7153
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11285.7617,
+                1395.7391,
+                -5268.4995
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11314.1465,
+                1395.7391,
+                -4683.1074
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11342.5312,
+                1395.7391,
+                -4097.7153
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12276.5889,
+                434.9953,
+                -3761.7622
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11370.915,
+                434.9953,
+                -3512.3225
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11370.915,
+                755.2432,
+                -3512.3225
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11370.915,
+                1075.4912,
+                -3512.3225
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11370.915,
+                1395.7391,
+                -3512.3225
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11752.9268,
+                434.9953,
+                -5291.1509
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11781.3105,
+                434.9953,
+                -4705.7593
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11838.0811,
+                434.9953,
+                -3534.9746
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                11866.4658,
+                434.9953,
+                -2949.5828
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12304.9736,
+                434.9953,
+                -3176.3701
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12333.3584,
+                434.9953,
+                -2590.9783
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12276.5889,
+                755.2432,
+                -3761.7622
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12304.9736,
+                755.2432,
+                -3176.3701
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12333.3584,
+                755.2432,
+                -2590.9783
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12276.5889,
+                1075.4912,
+                -3761.7622
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12304.9736,
+                1075.4912,
+                -3176.3701
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12333.3584,
+                1075.4912,
+                -2590.9783
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12163.0518,
+                434.9953,
+                -6103.3315
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12191.4355,
+                434.9953,
+                -5517.9399
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12219.8203,
+                434.9953,
+                -4932.5474
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12361.7422,
+                434.9953,
+                -2005.5854
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12361.7422,
+                755.2432,
+                -2005.5854
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12361.7422,
+                1075.4912,
+                -2005.5854
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12163.0518,
+                755.2432,
+                -6103.3315
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12611.6523,
+                434.9953,
+                -3778.009
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12640.0371,
+                434.9953,
+                -3192.6169
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12668.4209,
+                434.9953,
+                -2607.2251
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12611.6523,
+                755.2432,
+                -3778.009
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12640.0371,
+                755.2432,
+                -3192.6169
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12668.4209,
+                755.2432,
+                -2607.2251
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12611.6523,
+                1075.4912,
+                -3778.009
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12640.0371,
+                1075.4912,
+                -3192.6169
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12668.4209,
+                1075.4912,
+                -2607.2251
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12191.4355,
+                755.2432,
+                -5517.9399
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12219.8203,
+                755.2432,
+                -4932.5474
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12163.0518,
+                1075.4912,
+                -6103.3315
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12696.8057,
+                434.9953,
+                -2021.8323
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12696.8057,
+                755.2432,
+                -2021.8323
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12696.8057,
+                1075.4912,
+                -2021.8323
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12191.4355,
+                1075.4912,
+                -5517.9399
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12219.8203,
+                1075.4912,
+                -4932.5474
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12248.2051,
+                434.9953,
+                -4347.1548
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12248.2051,
+                755.2432,
+                -4347.1548
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12248.2051,
+                1075.4912,
+                -4347.1548
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12498.1152,
+                434.9953,
+                -6119.5786
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12526.499,
+                434.9953,
+                -5534.1865
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12554.8838,
+                434.9953,
+                -4948.7939
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12498.1152,
+                755.2432,
+                -6119.5786
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12526.499,
+                755.2432,
+                -5534.1865
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12554.8838,
+                755.2432,
+                -4948.7939
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12498.1152,
+                1075.4912,
+                -6119.5786
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12526.499,
+                1075.4912,
+                -5534.1865
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12554.8838,
+                1075.4912,
+                -4948.7939
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12583.2676,
+                434.9953,
+                -4363.4014
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_fence",
+            "position": [
+                12583.2676,
+                755.2432,
+                -4363.4014
+            ],
+            "rotation": [
+                90.0,
+                87.224,
+                180.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_main",
+            "position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_tree",
+            "position": [
+                2193.3664,
+                0.0,
+                -5922.496
+            ],
+            "rotation": [
+                0.0,
+                -238.7418,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_tree",
+            "position": [
+                2009.5062,
+                0.0,
+                -4359.0688
+            ],
+            "rotation": [
+                0.0,
+                -214.9276,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_tree",
+            "position": [
+                6415.1609,
+                0.0,
+                4025.7127
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_tree",
+            "position": [
+                4233.9619,
                 0.0,
                 3404.8782
+            ],
+            "rotation": [
+                0.0,
+                8.0897,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_GuardRail",
+            "position": [
+                4375.26,
+                0.0,
+                -1756.1192
+            ],
+            "rotation": [
+                0.0,
+                86.1918,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_GuardRail",
+            "position": [
+                4589.8026,
+                0.0,
+                -1709.9392
+            ],
+            "rotation": [
+                0.0,
+                86.1918,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_GuardRail",
+            "position": [
+                5020.5792,
+                0.0,
+                -1617.2151
+            ],
+            "rotation": [
+                0.0,
+                86.1918,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_GuardRail",
+            "position": [
+                4806.0366,
+                0.0,
+                -1663.3951
+            ],
+            "rotation": [
+                0.0,
+                86.1918,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_GuardRail",
+            "position": [
+                4482.953,
+                0.0,
+                3190.3303
+            ],
+            "rotation": [
+                0.0,
+                75.5932,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_GuardRail",
+            "position": [
+                4266.719,
+                0.0,
+                3143.7862
+            ],
+            "rotation": [
+                0.0,
+                75.5932,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_GuardRail",
+            "position": [
+                4052.1764,
+                0.0,
+                3097.6061
+            ],
+            "rotation": [
+                0.0,
+                75.5932,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_GuardRail",
+            "position": [
+                4697.4956,
+                0.0,
+                3236.5103
+            ],
+            "rotation": [
+                0.0,
+                75.5932,
+                0.0
+            ],
+            "rotation_order": "xyz",
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "asset": "BG_shingou",
+            "position": [
+                1891.5759,
+                0.0,
+                -2648.1094
             ],
             "rotation": [
                 0.0,
